@@ -112,7 +112,4 @@ Output: `add(999, 666) = 114514`
  * [sifive-libc](https://github.com/sifive/sifive-libc)
  * [open-bsd](https://www.openbsd.org)
 
-## License
-[![LGPL v3](https://www.gnu.org/graphics/lgplv3-with-text-154x68.png)](https://www.gnu.org/licenses/lgpl-3.0.txt)
-
 *The most rewarding thing I've ever done in my life was contributing the first RISC-V64 Inline Hook to the open source community at 18.7 years old*

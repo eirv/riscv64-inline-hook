@@ -112,7 +112,4 @@ void do_hook() {
  * [sifive-libc](https://github.com/sifive/sifive-libc)
  * [open-bsd](https://www.openbsd.org)
 
-## 许可证
-[![LGPL v3](https://www.gnu.org/graphics/lgplv3-with-text-154x68.png)](https://www.gnu.org/licenses/lgpl-3.0.txt)
-
 *我这辈子做过的最有成就感的事莫过于在 18.7 岁为开源社区贡献了第一份 RISC-V64 Inline Hook*
